@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="?android:colorBackground">
+
+    <!-- Toolbar -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="56dp"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:background="@color/red_primary" android:paddingHorizontal="8dp">
+        <ImageButton android:id="@+id/btnBack" android:layout_width="44dp" android:layout_height="44dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@android:drawable/ic_media_previous" android:tint="@color/white"
+            android:contentDescription="Back"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="PAYROLL" android:textColor="@color/white"
+            android:textSize="17sp" android:textStyle="bold" android:paddingStart="8dp"/>
+        <ImageButton android:id="@+id/btnCreateRun" android:layout_width="38dp" android:layout_height="38dp"
+            android:background="@drawable/bg_chip_red" android:layout_marginEnd="6dp"
+            android:src="@android:drawable/ic_input_add" android:tint="@color/white"
+            android:contentDescription="Create Payroll Run"/>
+        <ImageButton android:id="@+id/btnExport" android:layout_width="38dp" android:layout_height="38dp"
+            android:background="@drawable/bg_chip_red"
+            android:src="@android:drawable/ic_menu_share" android:tint="@color/white"
+            android:contentDescription="Export"/>
+    </LinearLayout>
+
+    <!-- Summary Cards -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="80dp"
+        android:orientation="horizontal" android:background="@color/dark_card"
+        android:paddingHorizontal="10dp" android:paddingVertical="8dp">
+        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent"
+            android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="TOTAL COMMISSIONS" android:textColor="#77FFFFFF" android:textSize="8sp"/>
+            <TextView android:id="@+id/tvTotalCommissions"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="KES 0" android:textColor="@color/white"
+                android:textSize="14sp" android:textStyle="bold" android:fontFamily="monospace"/>
+        </LinearLayout>
+        <View android:layout_width="1dp" android:layout_height="match_parent"
+            android:background="#33FFFFFF" android:layout_marginVertical="8dp"/>
+        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent"
+            android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="TOTAL DEDUCTIONS" android:textColor="#77FFFFFF" android:textSize="8sp"/>
+            <TextView android:id="@+id/tvTotalDeductions"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="KES 0" android:textColor="@color/red_light"
+                android:textSize="14sp" android:textStyle="bold" android:fontFamily="monospace"/>
+        </LinearLayout>
+        <View android:layout_width="1dp" android:layout_height="match_parent"
+            android:background="#33FFFFFF" android:layout_marginVertical="8dp"/>
+        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent"
+            android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="NET PAY" android:textColor="#77FFFFFF" android:textSize="8sp"/>
+            <TextView android:id="@+id/tvNetPay"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="KES 0" android:textColor="@color/green_status"
+                android:textSize="14sp" android:textStyle="bold" android:fontFamily="monospace"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Tab: Runs | Deductions -->
+    <com.google.android.material.tabs.TabLayout
+        android:id="@+id/tabLayout"
+        android:layout_width="match_parent" android:layout_height="44dp"
+        android:background="?colorSurface"
+        app:tabTextColor="@color/gray_text"
+        app:tabSelectedTextColor="@color/red_primary"
+        app:tabIndicatorColor="@color/red_primary"
+        app:tabMode="fixed" app:tabGravity="fill"
+        app:tabIndicatorHeight="3dp"/>
+
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/viewPager"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1"/>
+</LinearLayout>

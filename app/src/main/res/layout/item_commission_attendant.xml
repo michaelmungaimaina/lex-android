@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginHorizontal="0dp" android:layout_marginVertical="5dp"
+    app:cardCornerRadius="12dp" app:cardElevation="2dp"
+    app:cardBackgroundColor="?colorSurface">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="12dp">
+
+        <!-- Header row: Name + STATS button -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:layout_marginBottom="10dp">
+            <TextView android:id="@+id/tvAttendantName"
+                android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                android:text="JOHN DOE" android:textSize="15sp" android:textStyle="bold"
+                android:textColor="?colorOnSurface" android:letterSpacing="0.05"/>
+            <Button android:id="@+id/btnStats"
+                android:layout_width="wrap_content" android:layout_height="30dp"
+                android:text="STATS" android:textSize="11sp" android:textStyle="bold"
+                android:background="@drawable/bg_toggle_inactive" android:textColor="@color/red_primary"
+                android:paddingHorizontal="14dp"/>
+        </LinearLayout>
+
+        <!-- 3 KPI cards: CARWASH SALES | CARPET SALES | TOTAL SALES -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <!-- Carwash Sales -->
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical"
+                android:background="?colorSurfaceVariant" android:padding="10dp"
+                android:layout_marginEnd="5dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="CARWASH SALES" android:textSize="9sp" android:textColor="@color/gray_text"
+                    android:textStyle="bold" android:letterSpacing="0.05"/>
+                <TextView android:id="@+id/tvCarwashSales"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="0" android:textSize="20sp" android:textStyle="bold"
+                    android:textColor="?colorOnSurface" android:layout_marginTop="4dp"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:layout_marginTop="4dp">
+                    <TextView android:id="@+id/tvCarwashVsPercent"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="0%" android:textSize="10sp" android:textStyle="bold"
+                        android:textColor="@color/green_status"/>
+                    <View android:layout_width="1dp" android:layout_height="match_parent"
+                        android:background="@color/gray_border" android:layout_marginHorizontal="6dp"/>
+                    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:orientation="vertical">
+                        <TextView android:id="@+id/tvCarwashYesterday"
+                            android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="0" android:textSize="11sp" android:textColor="?colorOnSurface"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Yesterday" android:textSize="8sp" android:textColor="@color/gray_text"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Carpet Sales -->
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical"
+                android:background="?colorSurfaceVariant" android:padding="10dp"
+                android:layout_marginHorizontal="5dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="CARPET SALES" android:textSize="9sp" android:textColor="@color/gray_text"
+                    android:textStyle="bold" android:letterSpacing="0.05"/>
+                <TextView android:id="@+id/tvCarpetSales"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="0" android:textSize="20sp" android:textStyle="bold"
+                    android:textColor="?colorOnSurface" android:layout_marginTop="4dp"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:layout_marginTop="4dp">
+                    <TextView android:id="@+id/tvCarpetVsPercent"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="0%" android:textSize="10sp" android:textStyle="bold"
+                        android:textColor="@color/red_primary"/>
+                    <View android:layout_width="1dp" android:layout_height="match_parent"
+                        android:background="@color/gray_border" android:layout_marginHorizontal="6dp"/>
+                    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:orientation="vertical">
+                        <TextView android:id="@+id/tvCarpetYesterday"
+                            android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="0" android:textSize="11sp" android:textColor="?colorOnSurface"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Yesterday" android:textSize="8sp" android:textColor="@color/gray_text"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Total Sales -->
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical"
+                android:background="?colorSurfaceVariant" android:padding="10dp"
+                android:layout_marginStart="5dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="TOTAL SALES" android:textSize="9sp" android:textColor="@color/gray_text"
+                    android:textStyle="bold" android:letterSpacing="0.05"/>
+                <TextView android:id="@+id/tvTotalSales"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="0" android:textSize="20sp" android:textStyle="bold"
+                    android:textColor="?colorOnSurface" android:layout_marginTop="4dp"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:layout_marginTop="4dp">
+                    <TextView android:id="@+id/tvTotalVsPercent"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="0%" android:textSize="10sp" android:textStyle="bold"
+                        android:textColor="@color/red_primary"/>
+                    <View android:layout_width="1dp" android:layout_height="match_parent"
+                        android:background="@color/gray_border" android:layout_marginHorizontal="6dp"/>
+                    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:orientation="vertical">
+                        <TextView android:id="@+id/tvTotalYesterday"
+                            android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="0" android:textSize="11sp" android:textColor="?colorOnSurface"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                            android:text="Yesterday" android:textSize="8sp" android:textColor="@color/gray_text"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

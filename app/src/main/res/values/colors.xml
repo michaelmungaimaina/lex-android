@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand -->
+    <color name="red_primary">#E8001D</color>
+    <color name="red_deep">#C0001A</color>
+    <color name="red_accent">#FF0031</color>
+    <color name="red_darker">#8B0015</color>
+    <color name="red_light">#FF4D62</color>
+    <color name="red_surface">#FFEBEE</color>
+    <color name="red_bg">#FFF0F0</color>
+    <color name="blue_accent">#1E90FF</color>
+    <color name="blue_light">#4DA6FF</color>
+    <!-- Semantic -->
+    <color name="green_status">#00C851</color>
+    <color name="orange_status">#FF8800</color>
+    <color name="gold_status">#FFB800</color>
+    <color name="green_ready">#4CAF50</color>
+    <color name="amber_progress">#FFC107</color>
+    <!-- Dark theme -->
+    <color name="dark_bg">#0A0A0A</color>
+    <color name="dark_card">#1E1E1E</color>
+    <color name="dark_surface">#2C2C2C</color>
+    <!-- Light theme surfaces -->
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F5F5F5</color>
+    <color name="background">#F5E8E8</color>
+    <color name="screen_bg">#F5E8E8</color>
+    <color name="on_surface">#1C1B1F</color>
+    <color name="nav_bar_color">#FFFFFF</color>
+    <!-- Text -->
+    <color name="white">#FFFFFF</color>
+    <color name="white_90">#E6FFFFFF</color>
+    <color name="white_70">#B3FFFFFF</color>
+    <color name="white_40">#66FFFFFF</color>
+    <color name="gray_text">#888888</color>
+    <color name="gray_accent">#614D232B</color>
+    <color name="gray_border">#E0C8C8</color>
+    <!-- Status badges -->
+    <color name="status_pending_bg">#FFE8E8</color>
+    <color name="status_complete_bg">#E8FFE8</color>
+    <color name="status_manual_bg">#FFF8E0</color>
+    <color name="transparent">#00000000</color>
+    <!-- Bottom nav -->
+    <color name="bottom_nav_bg">#FFFFFF</color>
+    <color name="bottom_nav_selected">#E8001D</color>
+    <color name="bottom_nav_unselected">#999999</color>
+    <color name="on_background">#1C1B1F</color>
+    <color name="nav_bar_bg">#FFFFFF</color>
+    <color name="layout_tint">#DA070707</color>
+</resources>

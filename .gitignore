@@ -1,0 +1,39 @@
+# Gradle
+.gradle/
+build/
+**/build/
+.gradle-cache/
+
+# Local configuration
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+*.hprof
+.cxx/
+
+# Keystore files (IMPORTANT)
+*.jks
+*.keystore
+
+# External native build
+.externalNativeBuild/
+
+# Google Services (if generated locally)
+google-services.json
+
+# Log files
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Kotlin
+.kotlin/
+
+# Crashlytics
+com_crashlytics_export_strings.xml

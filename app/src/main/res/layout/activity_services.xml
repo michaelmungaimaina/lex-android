@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="?android:colorBackground">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="56dp"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:background="@color/red_primary" android:paddingHorizontal="8dp">
+        <ImageButton android:id="@+id/btnBack" android:layout_width="44dp" android:layout_height="44dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@android:drawable/ic_media_previous" android:tint="@color/white"
+            android:contentDescription="Back"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="SERVICES MANAGEMENT" android:textColor="@color/white"
+            android:textSize="17sp" android:textStyle="bold" android:paddingStart="8dp"/>
+        <ImageButton android:id="@+id/btnAddService" android:layout_width="38dp" android:layout_height="38dp"
+            android:background="@drawable/bg_chip_red"
+            android:src="@android:drawable/ic_input_add" android:tint="@color/white"
+            android:contentDescription="Add Service"/>
+        <ImageButton android:id="@+id/btnExport" android:layout_width="38dp" android:layout_height="38dp"
+            android:background="@drawable/bg_chip_red" android:layout_marginStart="6dp"
+            android:src="@android:drawable/ic_menu_share" android:tint="@color/white"
+            android:contentDescription="Export"/>
+    </LinearLayout>
+
+    <!-- Filter tabs: Carwash | Carpet -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="44dp"
+        android:orientation="horizontal" android:paddingHorizontal="12dp" android:paddingVertical="4dp"
+        android:background="?colorSurface">
+        <Button android:id="@+id/btnCarwash"
+            android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:text="CARWASH" android:textSize="12sp" android:background="@drawable/bg_red_btn"
+            android:textColor="@color/white" android:layout_marginEnd="6dp"/>
+        <Button android:id="@+id/btnCarpet"
+            android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:text="CARPET" android:textSize="12sp" android:background="@drawable/bg_toggle_inactive"
+            android:textColor="@color/gray_text" android:layout_marginStart="6dp"/>
+    </LinearLayout>
+
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+        android:id="@+id/swipeRefresh"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvServices"
+            android:layout_width="match_parent" android:layout_height="match_parent"
+            android:padding="10dp" android:clipToPadding="false"/>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+</LinearLayout>

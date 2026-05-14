@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="?colorSurfaceVariant"
+    android:layout_marginBottom="8dp"
+    android:padding="10dp">
+
+    <!-- Carpet ID + Status -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:layout_marginBottom="6dp">
+        <TextView android:id="@+id/tvCarpetId"
+            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="CARPET143" android:textSize="10sp" android:textColor="@color/gray_text"
+            android:fontFamily="monospace"/>
+        <TextView android:id="@+id/tvCarpetStatus"
+            android:layout_width="wrap_content" android:layout_height="24dp"
+            android:text="PENDING" android:textSize="9sp" android:textStyle="bold"
+            android:textColor="@color/white" android:gravity="center"
+            android:paddingHorizontal="10dp"
+            android:background="@drawable/bg_status_pending"/>
+    </LinearLayout>
+
+    <!-- Row 1: Phone | Units -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginBottom="4dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="PHONE" android:textSize="9sp" android:textColor="@color/gray_text" android:textStyle="bold"/>
+        <TextView android:id="@+id/tvPhone"
+            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1.5"
+            android:textSize="11sp" android:textColor="?colorOnSurface"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="1 UNIT" android:textSize="9sp" android:textColor="@color/gray_text" android:gravity="end"/>
+    </LinearLayout>
+
+    <!-- Row 2: Measurement | Amount -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginBottom="4dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="MEASUREMENT" android:textSize="9sp" android:textColor="@color/gray_text" android:textStyle="bold"/>
+        <TextView android:id="@+id/tvMeasurement"
+            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1.5"
+            android:textSize="11sp" android:textColor="?colorOnSurface"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="0.8"
+            android:text="AMOUNT" android:textSize="9sp" android:textColor="@color/gray_text" android:gravity="end"/>
+        <TextView android:id="@+id/tvAmount"
+            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:textSize="11sp" android:textColor="?colorOnSurface" android:textStyle="bold" android:gravity="end"/>
+    </LinearLayout>
+
+    <!-- Row 3: Type | Deposit (Cash + Mpesa) -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginBottom="4dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="TYPE" android:textSize="9sp" android:textColor="@color/gray_text" android:textStyle="bold"/>
+        <TextView android:id="@+id/tvType"
+            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1.5"
+            android:textSize="11sp" android:textColor="?colorOnSurface"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="0.8"
+            android:text="DEPOSIT" android:textSize="9sp" android:textColor="@color/gray_text" android:gravity="end"/>
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:orientation="vertical" android:gravity="end">
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="18dp"
+                    android:text=" Cash " android:textSize="8sp" android:gravity="center"
+                    android:background="#33FF0000" android:textColor="@color/red_primary"
+                    android:layout_marginEnd="4dp"/>
+                <TextView android:id="@+id/tvDepositCash"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="KSH. 0" android:textSize="10sp" android:textColor="?colorOnSurface"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="18dp"
+                    android:text="Mpesa" android:textSize="8sp" android:gravity="center"
+                    android:background="#3300C851" android:textColor="@color/green_status"
+                    android:layout_marginEnd="4dp"/>
+                <TextView android:id="@+id/tvDepositMpesa"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="KSH. 0" android:textSize="10sp" android:textColor="?colorOnSurface"/>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Row 4: Attendant | Balance -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginBottom="4dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="ATTENDANT" android:textSize="9sp" android:textColor="@color/gray_text" android:textStyle="bold"/>
+        <TextView android:id="@+id/tvAttendant"
+            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1.5"
+            android:textSize="11sp" android:textColor="?colorOnSurface"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="0.8"
+            android:text="BALANCE" android:textSize="9sp" android:textColor="@color/gray_text" android:gravity="end"/>
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:orientation="vertical" android:gravity="end">
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="18dp"
+                    android:text=" Cash " android:textSize="8sp" android:gravity="center"
+                    android:background="#33FF0000" android:textColor="@color/red_primary"
+                    android:layout_marginEnd="4dp"/>
+                <TextView android:id="@+id/tvBalanceCash"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="KSH. 0" android:textSize="10sp" android:textColor="?colorOnSurface"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="18dp"
+                    android:text="Mpesa" android:textSize="8sp" android:gravity="center"
+                    android:background="#3300C851" android:textColor="@color/green_status"
+                    android:layout_marginEnd="4dp"/>
+                <TextView android:id="@+id/tvBalanceMpesa"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="KSH. 0" android:textSize="10sp" android:textColor="?colorOnSurface"/>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Row 5: Date -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="DATE" android:textSize="9sp" android:textColor="@color/gray_text" android:textStyle="bold"/>
+        <TextView android:id="@+id/tvDate"
+            android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="3"
+            android:textSize="11sp" android:textColor="?colorOnSurface" android:gravity="end"/>
+    </LinearLayout>
+</LinearLayout>

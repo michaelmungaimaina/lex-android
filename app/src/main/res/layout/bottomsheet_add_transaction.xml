@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="24dp">
+    <View android:layout_width="40dp" android:layout_height="4dp"
+        android:background="#DDCCCC" android:layout_gravity="center"
+        android:layout_marginBottom="20dp"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Add New Entry" android:textSize="18sp" android:textStyle="bold"
+        android:textColor="?colorOnSurface" android:layout_marginBottom="20dp"/>
+    <Button android:id="@+id/btnNewVehicle"
+        android:layout_width="match_parent" android:layout_height="52dp"
+        android:text="🚗  New Vehicle Transaction"
+        android:textColor="@color/white" android:textSize="15sp"
+        android:background="@drawable/bg_red_btn" android:layout_marginBottom="12dp"/>
+    <Button android:id="@+id/btnNewCarpet"
+        android:layout_width="match_parent" android:layout_height="52dp"
+        android:text="🧹  New Carpet Job"
+        android:textColor="@color/red_primary" android:textSize="15sp"
+        android:background="@drawable/bg_toggle_inactive" android:layout_marginBottom="16dp"/>
+    <Button android:id="@+id/btnCancel"
+        android:layout_width="match_parent" android:layout_height="44dp"
+        android:text="Cancel" android:textColor="@color/gray_text"
+        android:background="@android:color/transparent" android:layout_marginBottom="8dp"/>
+</LinearLayout>

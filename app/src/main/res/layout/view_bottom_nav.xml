@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="64dp"
+    android:orientation="horizontal" android:background="@drawable/bg_bottom_bar">
+
+    <LinearLayout android:id="@+id/navHome" android:layout_width="0dp"
+        android:layout_height="match_parent" android:layout_weight="1"
+        android:orientation="vertical" android:gravity="center" android:clickable="true"
+        android:background="?attr/selectableItemBackground">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="🏠" android:textSize="22sp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Home" android:textSize="10sp" android:textStyle="bold"
+            android:textColor="@color/red_primary"/>
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/navSales" android:layout_width="0dp"
+        android:layout_height="match_parent" android:layout_weight="1"
+        android:orientation="vertical" android:gravity="center" android:clickable="true"
+        android:background="?attr/selectableItemBackground">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="📊" android:textSize="22sp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Sales" android:textSize="10sp" android:textColor="@color/gray_text"/>
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/navCommissions" android:layout_width="0dp"
+        android:layout_height="match_parent" android:layout_weight="1"
+        android:orientation="vertical" android:gravity="center" android:clickable="true"
+        android:background="?attr/selectableItemBackground">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="💰" android:textSize="22sp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Commissions" android:textSize="9sp" android:textColor="@color/gray_text"/>
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/navDashboard" android:layout_width="0dp"
+        android:layout_height="match_parent" android:layout_weight="1"
+        android:orientation="vertical" android:gravity="center" android:clickable="true"
+        android:background="?attr/selectableItemBackground">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="📋" android:textSize="22sp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Dashboard" android:textSize="10sp" android:textColor="@color/gray_text"/>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="20dp">
+    <View android:layout_width="40dp" android:layout_height="4dp"
+        android:background="#DDCCCC" android:layout_gravity="center"
+        android:layout_marginBottom="16dp"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Generate Statement" android:textSize="18sp" android:textStyle="bold"
+        android:textColor="?colorOnSurface" android:layout_marginBottom="14dp"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="From Date" android:textSize="11sp" android:textColor="@color/gray_text"
+        android:layout_marginBottom="4dp"/>
+    <Button android:id="@+id/btnDateFrom"
+        android:layout_width="match_parent" android:layout_height="52dp"
+        android:text="Select Start Date" android:background="@drawable/bg_input_white"
+        android:textColor="?colorOnSurface" android:gravity="start|center_vertical"
+        android:paddingHorizontal="16dp" android:layout_marginBottom="10dp"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="To Date" android:textSize="11sp" android:textColor="@color/gray_text"
+        android:layout_marginBottom="4dp"/>
+    <Button android:id="@+id/btnDateTo"
+        android:layout_width="match_parent" android:layout_height="52dp"
+        android:text="Select End Date" android:background="@drawable/bg_input_white"
+        android:textColor="?colorOnSurface" android:gravity="start|center_vertical"
+        android:paddingHorizontal="16dp" android:layout_marginBottom="14dp"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <Button android:id="@+id/btnCancel"
+            android:layout_width="0dp" android:layout_height="50dp" android:layout_weight="1"
+            android:text="Cancel" android:background="@drawable/bg_toggle_inactive"
+            android:textColor="@color/gray_text" android:layout_marginEnd="8dp"/>
+        <Button android:id="@+id/btnPdf"
+            android:layout_width="0dp" android:layout_height="50dp" android:layout_weight="1.5"
+            android:text="📄 PDF" android:background="@drawable/bg_red_btn"
+            android:textColor="@color/white" android:textStyle="bold" android:layout_marginEnd="6dp"/>
+        <Button android:id="@+id/btnExcel"
+            android:layout_width="0dp" android:layout_height="50dp" android:layout_weight="1.5"
+            android:text="📊 Excel" android:background="@drawable/bg_toggle_active"
+            android:textColor="@color/white" android:textStyle="bold"/>
+    </LinearLayout>
+</LinearLayout>

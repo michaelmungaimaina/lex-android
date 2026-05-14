@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="20dp">
+
+    <View android:layout_width="40dp" android:layout_height="4dp"
+        android:background="#DDCCCC" android:layout_gravity="center"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView android:id="@+id/tvSheetTitle"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Assign Attendant" android:textSize="18sp" android:textStyle="bold"
+        android:textColor="?colorOnSurface" android:layout_marginBottom="6dp"/>
+
+    <TextView android:id="@+id/tvServiceSubtitle"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textSize="12sp" android:textColor="@color/gray_text"
+        android:layout_marginBottom="14dp"/>
+
+    <!-- Service selector (shown when multiple services) -->
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="SERVICE" android:textSize="10sp" android:textColor="@color/red_primary"
+        android:textStyle="bold" android:letterSpacing="0.15" android:layout_marginBottom="6dp"/>
+    <Spinner android:id="@+id/spinnerService"
+        android:layout_width="match_parent" android:layout_height="52dp"
+        android:background="@drawable/bg_input_white" android:paddingHorizontal="12dp"
+        android:layout_marginBottom="14dp"/>
+
+    <!-- Multi-select attendants list -->
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="SELECT ATTENDANTS FOR THIS SERVICE"
+        android:textSize="10sp" android:textColor="@color/red_primary"
+        android:textStyle="bold" android:letterSpacing="0.15" android:layout_marginBottom="6dp"/>
+
+    <FrameLayout android:layout_width="match_parent" android:layout_height="220dp"
+        android:layout_marginBottom="12dp">
+        <ListView android:id="@+id/lvAttendants"
+            android:layout_width="match_parent" android:layout_height="match_parent"
+            android:divider="?colorSurfaceVariant" android:dividerHeight="0.5dp"
+            android:choiceMode="multipleChoice"/>
+    </FrameLayout>
+
+    <TextView android:id="@+id/tvSelectedCount"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="0 attendant(s) selected" android:textSize="11sp"
+        android:textColor="@color/blue_accent" android:gravity="center"
+        android:layout_marginBottom="10dp"/>
+
+    <!-- Commission preview -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:background="?colorSurfaceVariant"
+        android:padding="10dp" android:layout_marginBottom="14dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="Commission each:"
+            android:textSize="12sp" android:textColor="@color/gray_text"/>
+        <TextView android:id="@+id/tvCommissionEach"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="KES 0" android:textSize="13sp" android:textStyle="bold"
+            android:textColor="@color/red_primary" android:fontFamily="monospace"/>
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <Button android:id="@+id/btnCancel"
+            android:layout_width="0dp" android:layout_height="50dp" android:layout_weight="1"
+            android:text="Cancel" android:background="@drawable/bg_toggle_inactive"
+            android:textColor="@color/gray_text" android:layout_marginEnd="8dp"/>
+        <Button android:id="@+id/btnAssign"
+            android:layout_width="0dp" android:layout_height="50dp" android:layout_weight="2"
+            android:text="SAVE ASSIGNMENT" android:background="@drawable/bg_red_btn"
+            android:textColor="@color/white" android:textStyle="bold"/>
+    </LinearLayout>
+</LinearLayout>

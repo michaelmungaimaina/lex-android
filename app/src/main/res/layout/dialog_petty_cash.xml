@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="20dp">
+    <EditText android:id="@+id/etPettyAmount"
+        android:layout_width="match_parent" android:layout_height="56dp"
+        android:background="@drawable/bg_input_white" android:paddingHorizontal="16dp"
+        android:hint="Amount (KES)" android:textSize="20sp" android:textStyle="bold"
+        android:inputType="numberDecimal" android:gravity="center"
+        android:layout_marginBottom="10dp"/>
+    <EditText android:id="@+id/etPettyDescription"
+        android:layout_width="match_parent" android:layout_height="52dp"
+        android:background="@drawable/bg_input_white" android:paddingHorizontal="16dp"
+        android:hint="Description" android:layout_marginBottom="10dp"/>
+    <Spinner android:id="@+id/spPettyCategory"
+        android:layout_width="match_parent" android:layout_height="52dp"
+        android:background="@drawable/bg_input_white" android:paddingHorizontal="12dp"/>
+</LinearLayout>

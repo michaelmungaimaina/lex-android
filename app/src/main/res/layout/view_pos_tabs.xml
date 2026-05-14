@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="54dp"
+    android:orientation="horizontal" android:background="@color/red_primary"
+    android:paddingHorizontal="0dp">
+
+    <LinearLayout android:id="@+id/tabPos" android:layout_width="0dp"
+        android:layout_height="match_parent" android:layout_weight="1"
+        android:orientation="vertical" android:gravity="center"
+        android:paddingBottom="4dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="▣" android:textColor="@color/white" android:textSize="20sp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="POS" android:textColor="@color/white"
+            android:textSize="10sp" android:textStyle="bold" android:letterSpacing="0.1"/>
+        <View android:id="@+id/indicatorPos" android:layout_width="30dp"
+            android:layout_height="2dp" android:background="@color/white" android:layout_marginTop="2dp"/>
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/tabUnmatched" android:layout_width="0dp"
+        android:layout_height="match_parent" android:layout_weight="1"
+        android:orientation="vertical" android:gravity="center" android:paddingBottom="4dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="⚠" android:textColor="#AAFFFFFF" android:textSize="18sp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="UNMATCHED" android:textColor="#AAFFFFFF"
+            android:textSize="8sp" android:textStyle="bold"/>
+        <View android:id="@+id/indicatorUnmatched" android:layout_width="30dp"
+            android:layout_height="2dp" android:background="@color/transparent" android:layout_marginTop="2dp"/>
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/tabCash" android:layout_width="0dp"
+        android:layout_height="match_parent" android:layout_weight="1"
+        android:orientation="vertical" android:gravity="center" android:paddingBottom="4dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="💵" android:textColor="#AAFFFFFF" android:textSize="18sp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="CASH" android:textColor="#AAFFFFFF"
+            android:textSize="10sp" android:textStyle="bold"/>
+        <View android:id="@+id/indicatorCash" android:layout_width="30dp"
+            android:layout_height="2dp" android:background="@color/transparent" android:layout_marginTop="2dp"/>
+    </LinearLayout>
+
+    <LinearLayout android:id="@+id/tabCommissions" android:layout_width="0dp"
+        android:layout_height="match_parent" android:layout_weight="1"
+        android:orientation="vertical" android:gravity="center" android:paddingBottom="4dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="%" android:textColor="#AAFFFFFF" android:textSize="18sp" android:textStyle="bold"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="COMMISSIONS" android:textColor="#AAFFFFFF"
+            android:textSize="7sp" android:textStyle="bold"/>
+        <View android:id="@+id/indicatorCommissions" android:layout_width="30dp"
+            android:layout_height="2dp" android:background="@color/transparent" android:layout_marginTop="2dp"/>
+    </LinearLayout>
+</LinearLayout>

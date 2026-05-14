@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@+id/grp_main" android:checkableBehavior="single">
+        <item android:id="@+id/nav_home"       android:title="Home"           android:icon="@android:drawable/ic_menu_today"        android:checked="true"/>
+        <item android:id="@+id/nav_carpet"     android:title="Carpets"        android:icon="@android:drawable/ic_menu_gallery"/>
+        <item android:id="@+id/nav_sales"      android:title="Sales"          android:icon="@android:drawable/ic_menu_sort_by_size"/>
+        <item android:id="@+id/nav_stock"      android:title="Stock"          android:icon="@android:drawable/ic_menu_manage"/>
+        <item android:id="@+id/nav_petty"      android:title="Petty Cash"     android:icon="@android:drawable/ic_menu_send"/>
+        <item android:id="@+id/nav_attend"     android:title="Attendants"     android:icon="@android:drawable/ic_menu_myplaces"/>
+        <item android:id="@+id/nav_services"   android:title="Services"       android:icon="@android:drawable/ic_menu_manage"/>
+        <item android:id="@+id/nav_savings"    android:title="Employee Savings" android:icon="@android:drawable/ic_menu_agenda"/>
+        <item android:id="@+id/nav_payroll"    android:title="Payroll"        android:icon="@android:drawable/ic_menu_agenda"/>
+        <item android:id="@+id/nav_customers"  android:title="Customers"      android:icon="@android:drawable/ic_menu_myplaces"/>
+        <item android:id="@+id/nav_txns"       android:title="Transactions"   android:icon="@android:drawable/ic_menu_agenda"/>
+    </group>
+    <group android:id="@+id/grp_about">
+        <item android:id="@+id/nav_app"        android:title="App"/>
+        <item android:id="@+id/nav_license"    android:title="Licences"/>
+        <item android:id="@+id/nav_dev"        android:title="Developer"/>
+        <item android:id="@+id/nav_privacy"    android:title="Privacy Policy"/>
+        <item android:id="@+id/nav_feedback"   android:title="Feedback"/>
+        <item android:id="@+id/nav_rate"       android:title="Rate Us"/>
+        <item android:id="@+id/nav_theme"      android:title="Toggle Dark Mode"/>
+        <item android:id="@+id/nav_logout"     android:title="Logout"/>
+    </group>
+</menu>

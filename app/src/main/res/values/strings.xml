@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lex Carwash</string>
+    <string name="tagline">From Your Ride to Your Living Room, We\'ve Got You Covered</string>
+    <!-- Nav -->
+    <string name="home">Home</string>
+    <string name="sales">Sales</string>
+    <string name="commissions">Commissions</string>
+    <string name="dashboard">Dashboard</string>
+    <!-- Tabs -->
+    <string name="pos">POS</string>
+    <string name="unmatched">UNMATCHED</string>
+    <string name="cash">CASH</string>
+    <string name="vehicles">VEHICLES</string>
+    <string name="carpets">CARPETS</string>
+    <!-- Actions -->
+    <string name="add">Add</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="match">Match</string>
+    <string name="approve">Approve</string>
+    <string name="reject">Reject</string>
+    <string name="export_pdf">Export PDF</string>
+    <string name="export_excel">Export Excel</string>
+    <!-- Permissions -->
+    <string name="permission_camera">Camera access is needed to capture carpet photos</string>
+    <string name="permission_storage">Storage access is needed to save exports</string>
+    <string name="permission_denied">Permission denied. Some features may not work.</string>
+    <!-- Status -->
+    <string name="status_pending">PENDING</string>
+    <string name="status_complete">COMPLETE</string>
+    <string name="status_ready">READY</string>
+    <string name="status_in_progress">IN PROGRESS</string>
+    <string name="no_internet">No internet. Working offline.</string>
+    <string name="synced">Synced successfully</string>
+    <!-- Discount -->
+    <string name="discount_pending_approval">Discount pending director/ops manager approval</string>
+    <string name="discount_approved">Discount approved</string>
+    <string name="discount_rejected">Discount rejected</string>
+</resources>

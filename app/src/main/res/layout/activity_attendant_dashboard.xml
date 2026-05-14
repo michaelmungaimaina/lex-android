@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/dark_bg">
+
+    <!-- Dark red header with stats -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:background="@drawable/bg_red_gradient"
+        android:padding="18dp" android:paddingBottom="22dp">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical">
+                <TextView android:id="@+id/tvDate"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textColor="#AAFFFFFF" android:textSize="10sp" android:letterSpacing="0.2"/>
+                <TextView android:id="@+id/tvAttName"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textColor="@color/white" android:textSize="22sp"
+                    android:textStyle="bold" android:letterSpacing="0.1"/>
+            </LinearLayout>
+            <TextView android:id="@+id/tvRoleBadge"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="ATTENDANT" android:textColor="#CCFFFFFF" android:textSize="9sp"
+                android:textStyle="bold" android:letterSpacing="0.2"
+                android:background="#33FFFFFF" android:paddingHorizontal="10dp"
+                android:paddingVertical="4dp"/>
+        </LinearLayout>
+
+        <!-- Stats grid -->
+        <GridLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:columnCount="2" android:rowCount="2"
+            android:layout_marginTop="16dp" android:useDefaultMargins="true">
+
+            <LinearLayout android:layout_width="0dp" android:layout_height="80dp"
+                android:layout_columnWeight="1" android:orientation="vertical"
+                android:gravity="center_vertical" android:background="#33000000"
+                android:padding="12dp" android:layout_marginEnd="5dp" android:layout_marginBottom="5dp">
+                <TextView android:id="@+id/tvTotalComm"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="KES 0" android:textColor="@color/white"
+                    android:textSize="20sp" android:textStyle="bold"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="TOTAL COMMISSIONS" android:textColor="#77FFFFFF"
+                    android:textSize="8sp" android:letterSpacing="0.1"/>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="0dp" android:layout_height="80dp"
+                android:layout_columnWeight="1" android:orientation="vertical"
+                android:gravity="center_vertical" android:background="#22005500"
+                android:padding="12dp" android:layout_marginStart="5dp" android:layout_marginBottom="5dp">
+                <TextView android:id="@+id/tvCleared"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="KES 0" android:textColor="@color/green_status"
+                    android:textSize="20sp" android:textStyle="bold"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="CLEARED" android:textColor="#77FFFFFF"
+                    android:textSize="8sp" android:letterSpacing="0.1"/>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="0dp" android:layout_height="80dp"
+                android:layout_columnWeight="1" android:orientation="vertical"
+                android:gravity="center_vertical" android:background="#33000000"
+                android:padding="12dp" android:layout_marginEnd="5dp" android:layout_marginTop="5dp">
+                <TextView android:id="@+id/tvPending"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="KES 0" android:textColor="@color/gold_status"
+                    android:textSize="20sp" android:textStyle="bold"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="PENDING" android:textColor="#77FFFFFF"
+                    android:textSize="8sp" android:letterSpacing="0.1"/>
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="0dp" android:layout_height="80dp"
+                android:layout_columnWeight="1" android:orientation="vertical"
+                android:gravity="center_vertical" android:background="#33000000"
+                android:padding="12dp" android:layout_marginStart="5dp" android:layout_marginTop="5dp">
+                <TextView android:id="@+id/tvServicesCount"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="0" android:textColor="@color/white"
+                    android:textSize="28sp" android:textStyle="bold"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="SERVICES TODAY" android:textColor="#77FFFFFF"
+                    android:textSize="8sp" android:letterSpacing="0.1"/>
+            </LinearLayout>
+        </GridLayout>
+    </LinearLayout>
+
+    <!-- Ledger list -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvLedger"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:paddingTop="8dp" android:paddingHorizontal="14dp"
+        android:clipToPadding="false"/>
+
+    <!-- Bottom nav (dark) -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="64dp"
+        android:orientation="horizontal" android:background="@color/dark_card"
+        android:elevation="8dp">
+        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent"
+            android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="🏠" android:textSize="22sp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Home" android:textSize="10sp" android:textColor="@color/red_primary"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent"
+            android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="💰" android:textSize="22sp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Commission" android:textSize="9sp" android:textColor="#555555"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent"
+            android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="📋" android:textSize="22sp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="History" android:textSize="10sp" android:textColor="#555555"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/navProfile"
+            android:layout_width="0dp" android:layout_height="match_parent"
+            android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="👤" android:textSize="22sp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Profile" android:textSize="10sp" android:textColor="#555555"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

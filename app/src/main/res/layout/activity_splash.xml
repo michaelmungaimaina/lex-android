@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@drawable/splash_background_image"
+    android:backgroundTintMode="src_atop"
+    android:backgroundTint="#48070707">
+
+    <!-- Dimmed overlay -->
+    <View android:layout_width="match_parent" android:layout_height="match_parent"
+        android:background="@drawable/background_gradient"/>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+        android:orientation="vertical" android:gravity="center"
+        android:paddingHorizontal="32dp">
+
+        <!-- LEX logo -->
+        <TextView android:id="@+id/tvLex"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="LEX"
+            android:textSize="70sp"
+            android:textStyle="bold"
+            android:textColor="@color/red_accent"
+            android:letterSpacing="0.15"
+            android:alpha="0"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="CARWASH &amp;"
+            android:textSize="22sp" android:textStyle="bold"
+            android:textColor="@color/blue_light"
+            android:letterSpacing="0.3"
+            android:alpha="0" android:id="@+id/tvSub1"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="CARPET CLEANERS"
+            android:textSize="20sp" android:textStyle="bold"
+            android:textColor="@color/blue_light"
+            android:letterSpacing="0.3"
+            android:alpha="0" android:id="@+id/tvSub2"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="40dp"
+            android:text="Conveniency at best with a robust mobile Carwash POS."
+            android:textSize="12sp"
+            android:textColor="#D3FFFFFF"
+            android:gravity="center"
+            android:fontFamily="sans-serif-light"
+            android:alpha="0" android:id="@+id/tvTagline"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="40dp"
+            android:text="WELCOME!"
+            android:textSize="40sp" android:textStyle="bold"
+            android:textColor="@color/white"
+            android:letterSpacing="0.2"
+            android:alpha="0" android:id="@+id/tvWelcome"/>
+    </LinearLayout>
+
+    <!-- Progress bar at bottom -->
+    <ProgressBar android:id="@+id/progressBar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="200dp" android:layout_height="4dp"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="80dp"
+        android:progressTint="@color/red_primary"
+        android:progressBackgroundTint="#33FFFFFF"
+        android:progress="0" android:max="100"/>
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="32dp"
+        android:text="Developed With Love."
+        android:textColor="#66FFFFFF"
+        android:textSize="12sp"/>
+</FrameLayout>

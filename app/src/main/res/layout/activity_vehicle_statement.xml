@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="?android:colorBackground">
+
+    <!-- Toolbar -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="56dp"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:background="@color/red_primary" android:paddingHorizontal="8dp" android:elevation="4dp">
+        <ImageButton android:id="@+id/btnBack"
+            android:layout_width="44dp" android:layout_height="44dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@android:drawable/ic_media_previous" android:tint="@color/white"
+            android:contentDescription="Back"/>
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:orientation="vertical" android:paddingStart="8dp">
+            <TextView android:id="@+id/tvStmtReg"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="VEHICLE" android:textColor="@color/white"
+                android:textSize="16sp" android:textStyle="bold" android:fontFamily="monospace"/>
+            <TextView android:id="@+id/tvStmtModel"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="#CCFFFFFF" android:textSize="11sp"/>
+        </LinearLayout>
+        <ImageButton android:id="@+id/btnStmtExportPdf"
+            android:layout_width="38dp" android:layout_height="38dp"
+            android:background="@drawable/bg_chip_red" android:layout_marginEnd="6dp"
+            android:src="@android:drawable/ic_menu_share" android:tint="@color/white"
+            android:contentDescription="Export PDF"/>
+        <ImageButton android:id="@+id/btnStmtExportExcel"
+            android:layout_width="38dp" android:layout_height="38dp"
+            android:background="@drawable/bg_chip_red"
+            android:src="@android:drawable/stat_sys_download_done" android:tint="@color/white"
+            android:contentDescription="Export Excel"/>
+    </LinearLayout>
+
+    <!-- Balance + action strip -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="52dp"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:background="@color/dark_card" android:paddingHorizontal="12dp">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="TOTAL BALANCE (incl. today)" android:textSize="8sp"
+                android:textColor="#99FFFFFF" android:letterSpacing="0.1"/>
+            <TextView android:id="@+id/tvStmtBalance"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="KES 0" android:textSize="20sp" android:textStyle="bold"
+                android:textColor="@color/red_light" android:fontFamily="monospace"/>
+        </LinearLayout>
+        <Button android:id="@+id/btnStmtEReceipt"
+            android:layout_width="wrap_content" android:layout_height="34dp"
+            android:text="E-RECEIPT" android:textSize="10sp" android:textStyle="bold"
+            android:background="@drawable/bg_chip_red" android:textColor="@color/white"
+            android:paddingHorizontal="14dp" android:layout_marginEnd="8dp"/>
+        <Button android:id="@+id/btnStmtDetails"
+            android:layout_width="wrap_content" android:layout_height="34dp"
+            android:text="STATEMENT ▾" android:textSize="10sp" android:textStyle="bold"
+            android:background="@drawable/bg_toggle_inactive" android:textColor="@color/red_primary"
+            android:paddingHorizontal="14dp"/>
+    </LinearLayout>
+
+    <!-- Date filter bar -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="44dp"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:background="?colorSurface" android:paddingHorizontal="10dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="FROM" android:textSize="9sp" android:textColor="@color/gray_text"
+            android:layout_marginEnd="4dp"/>
+        <Button android:id="@+id/btnStmtDateFrom"
+            android:layout_width="0dp" android:layout_height="32dp" android:layout_weight="1"
+            android:text="All time" android:textSize="10sp"
+            android:background="@drawable/bg_toggle_inactive" android:textColor="?colorOnSurface"
+            android:layout_marginEnd="8dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="TO" android:textSize="9sp" android:textColor="@color/gray_text"
+            android:layout_marginEnd="4dp"/>
+        <Button android:id="@+id/btnStmtDateTo"
+            android:layout_width="0dp" android:layout_height="32dp" android:layout_weight="1"
+            android:text="Today" android:textSize="10sp"
+            android:background="@drawable/bg_toggle_inactive" android:textColor="?colorOnSurface"/>
+    </LinearLayout>
+
+    <!-- Column headers -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="30dp"
+        android:orientation="horizontal" android:background="#F0E0E0"
+        android:paddingHorizontal="10dp" android:gravity="center_vertical">
+        <TextView android:layout_width="80dp" android:layout_height="wrap_content"
+            android:text="DATE" android:textSize="9sp" android:textStyle="bold" android:textColor="?colorOnSurface"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="SERVICE" android:textSize="9sp" android:textStyle="bold" android:textColor="?colorOnSurface"/>
+        <TextView android:layout_width="68dp" android:layout_height="wrap_content"
+            android:text="DEBIT" android:textSize="9sp" android:textStyle="bold"
+            android:textColor="@color/red_primary" android:gravity="end"/>
+        <TextView android:layout_width="68dp" android:layout_height="wrap_content"
+            android:text="CREDIT" android:textSize="9sp" android:textStyle="bold"
+            android:textColor="@color/green_status" android:gravity="end"/>
+        <TextView android:layout_width="76dp" android:layout_height="wrap_content"
+            android:text="BALANCE" android:textSize="9sp" android:textStyle="bold"
+            android:textColor="?colorOnSurface" android:gravity="end"/>
+    </LinearLayout>
+
+    <!-- Statement list -->
+    <ProgressBar android:id="@+id/pbStmtLoading"
+        android:layout_width="match_parent" android:layout_height="3dp"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:visibility="gone" android:indeterminate="true"/>
+
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+        android:id="@+id/swipeRefresh"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvStatement"
+            android:layout_width="match_parent" android:layout_height="match_parent"
+            android:clipToPadding="false" android:paddingBottom="4dp"/>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+</LinearLayout>

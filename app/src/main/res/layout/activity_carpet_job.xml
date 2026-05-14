@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/screen_bg">
+
+    <!-- Toolbar -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="56dp"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:background="@color/red_primary" android:paddingHorizontal="8dp">
+        <ImageButton android:id="@+id/btnBack"
+            android:layout_width="44dp" android:layout_height="44dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@android:drawable/ic_media_previous" android:tint="@color/white"
+            android:contentDescription="Back"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="CARPET JOBS"
+            android:textColor="@color/white" android:textSize="18sp"
+            android:textStyle="bold" android:letterSpacing="0.1" android:paddingStart="8dp"/>
+        <Button android:id="@+id/btnAddCarpet"
+            android:layout_width="wrap_content" android:layout_height="36dp"
+            android:text="+ CARPET" android:textColor="@color/red_primary"
+            android:textSize="11sp" android:textStyle="bold"
+            android:background="@drawable/bg_card_white"
+            android:paddingHorizontal="12dp"/>
+    </LinearLayout>
+
+    <ScrollView android:id="@+id/scrollView"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="12dp">
+
+            <!-- Client section -->
+            <androidx.cardview.widget.CardView android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginBottom="12dp"
+                xmlns:app="http://schemas.android.com/apk/res-auto"
+                app:cardCornerRadius="14dp" app:cardElevation="2dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:padding="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="👤  CLIENT DETAILS"
+                        android:textColor="@color/red_primary" android:textSize="12sp"
+                        android:textStyle="bold" android:layout_marginBottom="10dp"/>
+                    <AutoCompleteTextView android:id="@+id/actvClientName"
+                        android:layout_width="match_parent" android:layout_height="52dp"
+                        android:background="@drawable/bg_input_white" android:paddingHorizontal="16dp"
+                        android:hint="Client Name *" android:textSize="15sp"
+                        android:inputType="textPersonName" android:layout_marginBottom="8dp"/>
+                    <EditText android:id="@+id/etClientPhone"
+                        android:layout_width="match_parent" android:layout_height="52dp"
+                        android:background="@drawable/bg_input_white" android:paddingHorizontal="16dp"
+                        android:hint="Phone Number" android:textSize="15sp" android:inputType="phone"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Carpet cards container (dynamically added) -->
+            <LinearLayout android:id="@+id/layoutCarpetCards"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Bottom save bar -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="64dp"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:background="@color/red_primary" android:paddingHorizontal="16dp">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="GRAND TOTAL" android:textColor="#CCFFFFFF" android:textSize="9sp"/>
+            <TextView android:id="@+id/tvGrandTotal"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="KES 0" android:textColor="@color/white"
+                android:textSize="22sp" android:textStyle="bold"/>
+        </LinearLayout>
+    <!-- Discount warning banner -->
+    <TextView android:id="@+id/tvDiscountNotice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#FFF3CD"
+        android:padding="12dp"
+        android:textSize="12sp"
+        android:textColor="#856404"
+        android:visibility="gone"
+        android:layout_marginHorizontal="12dp"
+        android:layout_marginBottom="6dp"/>
+
+    <Button android:id="@+id/btnSaveAll"
+            android:layout_width="120dp" android:layout_height="44dp"
+            android:text="SAVE ALL JOBS" android:textColor="@color/white_90"
+            android:textStyle="bold" android:textSize="11sp"
+            android:background="@drawable/bg_card_white"/>
+        <ProgressBar android:id="@+id/pbSave"
+            android:layout_width="32dp" android:layout_height="32dp"
+            android:layout_marginStart="8dp"
+            android:indeterminateTint="@color/white" android:visibility="gone"/>
+    </LinearLayout>
+</LinearLayout>

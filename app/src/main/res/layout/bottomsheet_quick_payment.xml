@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:padding="20dp">
+
+    <View android:layout_width="40dp" android:layout_height="4dp"
+        android:background="#DDCCCC" android:layout_gravity="center"
+        android:layout_marginBottom="14dp"/>
+
+    <!-- Header with reg + amount due -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:layout_marginBottom="4dp">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:orientation="vertical">
+            <TextView android:id="@+id/tvQpReg"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textSize="20sp" android:textStyle="bold" android:textColor="?colorOnSurface"
+                android:fontFamily="monospace"/>
+            <TextView android:id="@+id/tvQpModel"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textSize="11sp" android:textColor="@color/gray_text"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:orientation="vertical" android:gravity="end">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="DUE" android:textSize="9sp" android:textColor="@color/gray_text"
+                android:letterSpacing="0.2" android:gravity="end"/>
+            <TextView android:id="@+id/tvQpBalance"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textSize="22sp" android:textStyle="bold" android:textColor="@color/red_primary"
+                android:fontFamily="monospace"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Services summary -->
+    <TextView android:id="@+id/tvQpServices"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textSize="11sp" android:textColor="@color/gray_text"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Payment method tabs -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="42dp"
+        android:orientation="horizontal" android:layout_marginBottom="14dp">
+        <Button android:id="@+id/btnQpCash"
+            android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:text="💵 CASH" android:textSize="11sp" android:textStyle="bold"
+            android:background="@drawable/bg_red_btn" android:textColor="@color/white"
+            android:layout_marginEnd="4dp"/>
+        <Button android:id="@+id/btnQpMpesa"
+            android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:text="📱 M-PESA" android:textSize="11sp" android:textStyle="bold"
+            android:background="@drawable/bg_toggle_inactive" android:textColor="@color/gray_text"
+            android:layout_marginEnd="4dp"/>
+        <Button android:id="@+id/btnQpMixed"
+            android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+            android:text="🔀 MIXED" android:textSize="11sp" android:textStyle="bold"
+            android:background="@drawable/bg_toggle_inactive" android:textColor="@color/gray_text"/>
+    </LinearLayout>
+
+    <!-- CASH panel -->
+    <LinearLayout android:id="@+id/panelCash"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:visibility="gone">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Cash Amount" android:textSize="11sp" android:textColor="@color/gray_text"
+            android:layout_marginBottom="6dp"/>
+        <EditText android:id="@+id/etQpCashAmount"
+            android:layout_width="match_parent" android:layout_height="56dp"
+            android:background="@drawable/bg_input_white" android:paddingHorizontal="16dp"
+            android:inputType="numberDecimal" android:textSize="20sp"
+            android:fontFamily="monospace" android:layout_marginBottom="10dp"/>
+    </LinearLayout>
+
+    <!-- MPESA panel -->
+    <LinearLayout android:id="@+id/panelMpesa"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:visibility="gone">
+        <EditText android:id="@+id/etQpPhone"
+            android:layout_width="match_parent" android:layout_height="52dp"
+            android:background="@drawable/bg_input_white" android:paddingHorizontal="16dp"
+            android:hint="Phone (07XXXXXXXX)" android:inputType="phone"
+            android:layout_marginBottom="8dp"/>
+        <EditText android:id="@+id/etQpRef"
+            android:layout_width="match_parent" android:layout_height="52dp"
+            android:background="@drawable/bg_input_white" android:paddingHorizontal="16dp"
+            android:hint="M-Pesa Reference (if already paid)"
+            android:inputType="textCapCharacters" android:fontFamily="monospace"
+            android:layout_marginBottom="8dp"/>
+        <Button android:id="@+id/btnQpSTK"
+            android:layout_width="match_parent" android:layout_height="44dp"
+            android:text="📲 Send STK Push to Phone" android:textSize="12sp"
+            android:background="@color/green_status" android:textColor="@color/white"
+            android:textStyle="bold" android:layout_marginBottom="10dp"/>
+    </LinearLayout>
+
+    <!-- MIXED panel -->
+    <LinearLayout android:id="@+id/panelMixed"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:visibility="gone">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Cash portion" android:textSize="11sp" android:textColor="@color/gray_text"
+            android:layout_marginBottom="4dp"/>
+        <EditText android:id="@+id/etQpMixedCash"
+            android:layout_width="match_parent" android:layout_height="52dp"
+            android:background="@drawable/bg_input_white" android:paddingHorizontal="16dp"
+            android:hint="KES" android:inputType="numberDecimal"
+            android:fontFamily="monospace" android:layout_marginBottom="8dp"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="M-Pesa phone (balance via STK)" android:textSize="11sp"
+            android:textColor="@color/gray_text" android:layout_marginBottom="4dp"/>
+        <EditText android:id="@+id/etQpMixedPhone"
+            android:layout_width="match_parent" android:layout_height="52dp"
+            android:background="@drawable/bg_input_white" android:paddingHorizontal="16dp"
+            android:hint="07XXXXXXXX" android:inputType="phone"
+            android:layout_marginBottom="8dp"/>
+        <!-- Balance breakdown -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:background="?colorSurfaceVariant" android:padding="10dp"
+            android:layout_marginBottom="8dp">
+            <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="M-Pesa balance:"
+                android:textSize="12sp" android:textColor="@color/gray_text"/>
+            <TextView android:id="@+id/tvQpMpesaBalance"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="KES 0" android:textSize="14sp" android:textStyle="bold"
+                android:textColor="@color/blue_accent" android:fontFamily="monospace"/>
+        </LinearLayout>
+        <Button android:id="@+id/btnQpMixedSTK"
+            android:layout_width="match_parent" android:layout_height="44dp"
+            android:text="📲 Send STK for Balance" android:textSize="12sp"
+            android:background="@color/green_status" android:textColor="@color/white"
+            android:textStyle="bold" android:layout_marginBottom="10dp"/>
+    </LinearLayout>
+
+    <!-- Error text -->
+    <TextView android:id="@+id/tvQpError"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textColor="@color/red_primary" android:textSize="12sp"
+        android:gravity="center" android:visibility="gone" android:layout_marginBottom="8dp"/>
+
+    <!-- Confirm button -->
+    <Button android:id="@+id/btnQpConfirm"
+        android:layout_width="match_parent" android:layout_height="54dp"
+        android:text="CONFIRM PAYMENT" android:textSize="14sp" android:textStyle="bold"
+        android:background="@drawable/bg_red_btn" android:textColor="@color/white"/>
+</LinearLayout>

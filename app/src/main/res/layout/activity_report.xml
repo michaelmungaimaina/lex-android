@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/dark_bg">
+
+    <!-- Header -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="56dp"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:background="@drawable/bg_red_gradient" android:paddingHorizontal="14dp">
+        <ImageButton android:id="@+id/btnBack"
+            android:layout_width="44dp" android:layout_height="44dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@android:drawable/ic_media_previous" android:tint="@color/white"
+            android:contentDescription="Back"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="DAILY REPORT"
+            android:textColor="@color/white" android:textSize="18sp"
+            android:textStyle="bold" android:letterSpacing="0.15" android:paddingStart="8dp"/>
+        <TextView android:id="@+id/tvReportDate"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textColor="#CCFFFFFF" android:textSize="11sp"
+            android:background="#33FFFFFF" android:paddingHorizontal="10dp" android:paddingVertical="4dp"
+            android:fontFamily="monospace"/>
+    </LinearLayout>
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="14dp">
+
+            <!-- Branch selector -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="40dp"
+                android:orientation="horizontal" android:layout_marginBottom="14dp">
+                <Button android:id="@+id/btnBranch1"
+                    android:layout_width="0dp" android:layout_height="match_parent"
+                    android:layout_weight="1" android:text="LOWER KABETE"
+                    android:textColor="@color/white" android:textSize="10sp" android:textStyle="bold"
+                    android:background="@drawable/bg_red_btn" android:layout_marginEnd="6dp"/>
+                <Button android:id="@+id/btnBranch2"
+                    android:layout_width="0dp" android:layout_height="match_parent"
+                    android:layout_weight="1" android:text="KAMUTI-INI"
+                    android:textColor="#555555" android:textSize="10sp" android:textStyle="bold"
+                    android:background="@drawable/bg_dark_card" android:layout_marginStart="6dp"/>
+            </LinearLayout>
+
+            <!-- KPI Grid -->
+            <GridLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:columnCount="2" android:useDefaultMargins="true" android:layout_marginBottom="14dp">
+
+                <LinearLayout android:layout_width="0dp" android:layout_height="90dp"
+                    android:layout_columnWeight="1" android:orientation="vertical"
+                    android:background="@drawable/bg_dark_card" android:padding="14dp"
+                    android:layout_marginEnd="5dp" android:layout_marginBottom="5dp">
+                    <View android:layout_width="match_parent" android:layout_height="3dp"
+                        android:background="@color/red_primary" android:layout_marginBottom="8dp"/>
+                    <TextView android:id="@+id/tvCarwashRev"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="KES 0" android:textColor="@color/white"
+                        android:textSize="20sp" android:textStyle="bold"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="CARWASH REVENUE" android:textColor="#55FFFFFF" android:textSize="8sp"/>
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="0dp" android:layout_height="90dp"
+                    android:layout_columnWeight="1" android:orientation="vertical"
+                    android:background="@drawable/bg_dark_card" android:padding="14dp"
+                    android:layout_marginStart="5dp" android:layout_marginBottom="5dp">
+                    <View android:layout_width="match_parent" android:layout_height="3dp"
+                        android:background="@color/blue_accent" android:layout_marginBottom="8dp"/>
+                    <TextView android:id="@+id/tvCarpetRev"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="KES 0" android:textColor="@color/white"
+                        android:textSize="20sp" android:textStyle="bold"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="CARPET REVENUE" android:textColor="#55FFFFFF" android:textSize="8sp"/>
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="0dp" android:layout_height="90dp"
+                    android:layout_columnWeight="1" android:orientation="vertical"
+                    android:background="@drawable/bg_dark_card" android:padding="14dp"
+                    android:layout_marginEnd="5dp" android:layout_marginTop="5dp">
+                    <View android:layout_width="match_parent" android:layout_height="3dp"
+                        android:background="@color/green_status" android:layout_marginBottom="8dp"/>
+                    <TextView android:id="@+id/tvTotalCollected"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="KES 0" android:textColor="@color/green_status"
+                        android:textSize="20sp" android:textStyle="bold"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="TOTAL COLLECTED" android:textColor="#55FFFFFF" android:textSize="8sp"/>
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="0dp" android:layout_height="90dp"
+                    android:layout_columnWeight="1" android:orientation="vertical"
+                    android:background="@drawable/bg_dark_card" android:padding="14dp"
+                    android:layout_marginStart="5dp" android:layout_marginTop="5dp">
+                    <View android:layout_width="match_parent" android:layout_height="3dp"
+                        android:background="@color/gold_status" android:layout_marginBottom="8dp"/>
+                    <TextView android:id="@+id/tvOutstanding"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="KES 0" android:textColor="@color/gold_status"
+                        android:textSize="20sp" android:textStyle="bold"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="OUTSTANDING" android:textColor="#55FFFFFF" android:textSize="8sp"/>
+                </LinearLayout>
+            </GridLayout>
+
+            <!-- Payment breakdown card -->
+            <LinearLayout android:id="@+id/layoutBreakdown"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:background="@drawable/bg_dark_card"
+                android:padding="16dp" android:layout_marginBottom="14dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="PAYMENT METHODS" android:textColor="#55FFFFFF"
+                    android:textSize="9sp" android:letterSpacing="0.2" android:layout_marginBottom="14dp"/>
+
+                <!-- M-Pesa -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical"
+                    android:layout_marginBottom="10dp">
+                    <View android:layout_width="10dp" android:layout_height="10dp"
+                        android:background="@drawable/bg_status_complete" android:layout_marginEnd="10dp"/>
+                    <TextView android:layout_width="60dp" android:layout_height="wrap_content"
+                        android:text="M-Pesa" android:textColor="#AAFFFFFF" android:textSize="12sp" android:textStyle="bold"/>
+                    <FrameLayout android:layout_width="0dp" android:layout_height="6dp"
+                        android:layout_weight="1" android:background="#22FFFFFF" android:layout_marginHorizontal="8dp">
+                        <View android:id="@+id/barMpesa" android:layout_width="0dp"
+                            android:layout_height="match_parent" android:background="@color/green_status"/>
+                    </FrameLayout>
+                    <TextView android:id="@+id/tvMpesaAmt"
+                        android:layout_width="70dp" android:layout_height="wrap_content"
+                        android:text="0" android:textColor="#CCFFFFFF" android:textSize="11sp"
+                        android:gravity="end" android:fontFamily="monospace"/>
+                </LinearLayout>
+
+                <!-- Cash -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical"
+                    android:layout_marginBottom="10dp">
+                    <View android:layout_width="10dp" android:layout_height="10dp"
+                        android:background="@drawable/bg_status_manual" android:layout_marginEnd="10dp"/>
+                    <TextView android:layout_width="60dp" android:layout_height="wrap_content"
+                        android:text="Cash" android:textColor="#AAFFFFFF" android:textSize="12sp" android:textStyle="bold"/>
+                    <FrameLayout android:layout_width="0dp" android:layout_height="6dp"
+                        android:layout_weight="1" android:background="#22FFFFFF" android:layout_marginHorizontal="8dp">
+                        <View android:id="@+id/barCash" android:layout_width="0dp"
+                            android:layout_height="match_parent" android:background="@color/gold_status"/>
+                    </FrameLayout>
+                    <TextView android:id="@+id/tvCashAmt"
+                        android:layout_width="70dp" android:layout_height="wrap_content"
+                        android:text="0" android:textColor="#CCFFFFFF" android:textSize="11sp"
+                        android:gravity="end" android:fontFamily="monospace"/>
+                </LinearLayout>
+
+                <!-- Card -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:gravity="center_vertical">
+                    <View android:layout_width="10dp" android:layout_height="10dp"
+                        android:background="@drawable/bg_status_pending" android:layout_marginEnd="10dp"/>
+                    <TextView android:layout_width="60dp" android:layout_height="wrap_content"
+                        android:text="Card" android:textColor="#AAFFFFFF" android:textSize="12sp" android:textStyle="bold"/>
+                    <FrameLayout android:layout_width="0dp" android:layout_height="6dp"
+                        android:layout_weight="1" android:background="#22FFFFFF" android:layout_marginHorizontal="8dp">
+                        <View android:id="@+id/barCard" android:layout_width="0dp"
+                            android:layout_height="match_parent" android:background="@color/blue_accent"/>
+                    </FrameLayout>
+                    <TextView android:id="@+id/tvCardAmt"
+                        android:layout_width="70dp" android:layout_height="wrap_content"
+                        android:text="0" android:textColor="#CCFFFFFF" android:textSize="11sp"
+                        android:gravity="end" android:fontFamily="monospace"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Loading state -->
+            <ProgressBar android:id="@+id/pbReport"
+                android:layout_width="40dp" android:layout_height="40dp"
+                android:layout_gravity="center" android:indeterminateTint="@color/red_primary"
+                android:visibility="gone"/>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+
+        <View android:layout_width="40dp" android:layout_height="4dp"
+            android:background="#DDCCCC" android:layout_gravity="center"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView android:id="@+id/tvTitle"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="New Savings Account" android:textSize="18sp" android:textStyle="bold"
+            android:textColor="?colorOnSurface" android:layout_marginBottom="14dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Attendant *" android:textSize="11sp" android:textColor="@color/gray_text"
+            android:layout_marginBottom="4dp"/>
+        <Spinner android:id="@+id/spinnerAttendant"
+            android:layout_width="match_parent" android:layout_height="52dp"
+            android:background="@drawable/bg_input_white" android:paddingHorizontal="12dp"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Account Name *" android:textSize="11sp" android:textColor="@color/gray_text"
+            android:layout_marginBottom="4dp"/>
+        <EditText android:id="@+id/etAccountName"
+            android:layout_width="match_parent" android:layout_height="52dp"
+            android:background="@drawable/bg_input_white" android:paddingHorizontal="16dp"
+            android:hint="e.g. House Savings, School Fees"
+            android:inputType="textCapWords" android:layout_marginBottom="10dp"/>
+
+        <EditText android:id="@+id/etDescription"
+            android:layout_width="match_parent" android:layout_height="52dp"
+            android:background="@drawable/bg_input_white" android:paddingHorizontal="16dp"
+            android:hint="Description (optional)" android:layout_marginBottom="14dp"/>
+
+        <!-- Auto-deduction section -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:background="?colorSurfaceVariant" android:padding="12dp"
+            android:layout_marginBottom="10dp">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Auto-deduct from payroll" android:textSize="13sp"
+                    android:textStyle="bold" android:textColor="?colorOnSurface"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Automatically deducted when payroll is paid"
+                    android:textSize="10sp" android:textColor="@color/gray_text"/>
+            </LinearLayout>
+            <Switch android:id="@+id/switchAutoDeduct"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:checked="false"/>
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/layoutAutoDeductSettings"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:visibility="gone">
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Deduction Type" android:textSize="11sp"
+                android:textColor="@color/gray_text" android:layout_marginBottom="4dp"/>
+            <Spinner android:id="@+id/spinnerDeductType"
+                android:layout_width="match_parent" android:layout_height="52dp"
+                android:background="@drawable/bg_input_white" android:paddingHorizontal="12dp"
+                android:layout_marginBottom="10dp"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="Deduction Amount / Percentage" android:textSize="11sp"
+                android:textColor="@color/gray_text" android:layout_marginBottom="4dp"/>
+            <EditText android:id="@+id/etDeductValue"
+                android:layout_width="match_parent" android:layout_height="52dp"
+                android:background="@drawable/bg_input_white" android:paddingHorizontal="16dp"
+                android:hint="Enter amount or %" android:inputType="numberDecimal"
+                android:layout_marginBottom="10dp"/>
+        </LinearLayout>
+
+        <!-- Goal section -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="SAVINGS GOAL (optional)" android:textSize="11sp"
+            android:textColor="@color/red_primary" android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText android:id="@+id/etGoalName"
+            android:layout_width="match_parent" android:layout_height="52dp"
+            android:background="@drawable/bg_input_white" android:paddingHorizontal="16dp"
+            android:hint="Goal name (e.g. Buy Land)" android:inputType="textCapWords"
+            android:layout_marginBottom="10dp"/>
+
+        <EditText android:id="@+id/etGoalAmount"
+            android:layout_width="match_parent" android:layout_height="52dp"
+            android:background="@drawable/bg_input_white" android:paddingHorizontal="16dp"
+            android:hint="Target amount (KES)" android:inputType="numberDecimal"
+            android:layout_marginBottom="14dp"/>
+
+        <TextView android:id="@+id/tvError"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="@color/red_primary" android:textSize="12sp"
+            android:gravity="center" android:visibility="gone" android:layout_marginBottom="8dp"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <Button android:id="@+id/btnCancel"
+                android:layout_width="0dp" android:layout_height="50dp" android:layout_weight="1"
+                android:text="Cancel" android:background="@drawable/bg_toggle_inactive"
+                android:textColor="@color/gray_text" android:layout_marginEnd="8dp"/>
+            <Button android:id="@+id/btnSave"
+                android:layout_width="0dp" android:layout_height="50dp" android:layout_weight="2"
+                android:text="CREATE ACCOUNT" android:background="@drawable/bg_red_btn"
+                android:textColor="@color/white"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

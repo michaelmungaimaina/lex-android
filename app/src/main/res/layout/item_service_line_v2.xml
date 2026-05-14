@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:background="@color/white"
+    android:layout_marginBottom="8dp" android:elevation="1dp">
+
+    <!-- Red left accent -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <View android:layout_width="4dp" android:layout_height="match_parent"
+             android:background="@color/red_primary"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="10dp">
+
+            <!-- Row 1: name + price + remove -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:id="@+id/tvServiceName"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:textSize="14sp" android:textStyle="bold" android:textColor="#222222"/>
+                    <TextView android:id="@+id/tvServiceModel"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:textSize="10sp" android:textColor="@color/gray_text"/>
+                </LinearLayout>
+                <TextView android:id="@+id/tvServicePrice"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textSize="16sp" android:textStyle="bold"
+                    android:textColor="@color/red_primary" android:layout_marginEnd="8dp"/>
+                <ImageButton android:id="@+id/btnRemoveService"
+                    android:layout_width="28dp" android:layout_height="28dp"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:src="@android:drawable/ic_menu_close_clear_cancel"
+                    android:tint="@color/gray_text" android:contentDescription="Remove"/>
+            </LinearLayout>
+
+            <!-- Row 2: attendant picker -->
+            <LinearLayout android:id="@+id/layoutAttendantPick"
+                android:layout_width="match_parent" android:layout_height="36dp"
+                android:orientation="horizontal" android:gravity="center_vertical"
+                android:background="#FFF0F0" android:paddingHorizontal="8dp"
+                android:layout_marginTop="6dp"
+                android:clickable="true" android:focusable="true">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="👤" android:textSize="13sp" android:layout_marginEnd="6dp"/>
+                <TextView android:id="@+id/tvServiceAttendants"
+                    android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:textSize="11sp"
+                    android:textColor="@color/gray_text" android:fontFamily="monospace"
+                    android:text="Tap to assign attendant(s)"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="✎" android:textSize="14sp" android:textColor="@color/red_primary"/>
+            </LinearLayout>
+
+            <!-- Row 3: commission preview -->
+            <TextView android:id="@+id/tvServiceCommission"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:textSize="10sp" android:textColor="@color/gray_text"
+                android:fontFamily="monospace" android:paddingTop="4dp"
+                android:text="Commission: —"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

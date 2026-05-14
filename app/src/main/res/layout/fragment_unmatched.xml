@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="?android:colorBackground">
+
+    <!-- Vehicles / Carpets toggle -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:padding="10dp" android:gravity="center">
+        <Button android:id="@+id/btnVehiclesTab"
+            android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1"
+            android:text="VEHICLES" android:textColor="@color/red_primary"
+            android:textSize="13sp" android:textStyle="bold"
+            android:background="@drawable/bg_toggle_active" android:layout_marginEnd="6dp"/>
+        <Button android:id="@+id/btnCarpetsTab"
+            android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1"
+            android:text="CARPETS" android:textColor="@color/gray_text"
+            android:textSize="13sp" android:textStyle="bold"
+            android:background="@drawable/bg_toggle_inactive" android:layout_marginStart="6dp"/>
+    </LinearLayout>
+
+    <!-- Summary header -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:background="@color/dark_card"
+        android:paddingHorizontal="14dp" android:paddingVertical="8dp"
+        android:gravity="center_vertical">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="UNMATCHED M-PESA" android:textColor="#AAFFFFFF"
+                android:textSize="9sp" android:letterSpacing="0.2"/>
+            <TextView android:id="@+id/tvUnmatchedCount"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="0 transactions" android:textColor="@color/white"
+                android:textSize="14sp" android:textStyle="bold"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:orientation="vertical" android:gravity="end">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="TOTAL UNMATCHED" android:textColor="#AAFFFFFF"
+                android:textSize="9sp" android:letterSpacing="0.2"/>
+            <TextView android:id="@+id/tvUnmatchedTotal"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="KES 0" android:textColor="@color/white"
+                android:textSize="18sp" android:textStyle="bold" android:fontFamily="monospace"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Table column headers -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="34dp"
+        android:orientation="horizontal" android:background="#F0E0E0"
+        android:paddingHorizontal="10dp" android:gravity="center_vertical">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2"
+            android:text="PHONE / REF" android:textSize="10sp" android:textStyle="bold" android:textColor="?colorOnSurface"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:text="TIME" android:textSize="10sp" android:textStyle="bold" android:textColor="?colorOnSurface"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2"
+            android:text="ACC. NO" android:textSize="10sp" android:textStyle="bold" android:textColor="?colorOnSurface"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1.5"
+            android:text="AMOUNT" android:textSize="10sp" android:textStyle="bold" android:textColor="?colorOnSurface"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2"
+            android:text="M-PESA REF" android:textSize="10sp" android:textStyle="bold" android:textColor="?colorOnSurface"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="0.6"
+            android:text="⋮" android:textSize="14sp" android:textStyle="bold"
+            android:textColor="?colorOnSurface" android:gravity="center"/>
+    </LinearLayout>
+
+    <!-- Hint -->
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="  💡 Long-press to Match or Cancel"
+        android:textSize="10sp" android:textColor="@color/gray_text"
+        android:background="?colorSurface" android:paddingVertical="4dp"/>
+
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+        android:id="@+id/swipeRefresh"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvUnmatched"
+            android:layout_width="match_parent" android:layout_height="match_parent"/>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+</LinearLayout>
